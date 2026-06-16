@@ -1,0 +1,31 @@
+```
+# Gradle
+.gradle/
+build/
+target/
+
+# Dependencies
+libs/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+```
