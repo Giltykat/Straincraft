@@ -1,0 +1,14 @@
+{
+    "modid": "straincraft",
+    "name": "StrainCraft",
+    "description": "A cannabis breeding and genetics mod for Minecraft",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["StrainCraft Team"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+}
