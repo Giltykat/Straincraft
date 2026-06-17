@@ -1,6 +1,16 @@
-plugins {
-    id 'net.minecraftforge.gradle.forge' version '6.0.24'
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+        jcenter()
+        maven { url = 'https://files.minecraftforge.net/maven' }
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.1.6'
+    }
 }
+
+apply plugin: 'net.minecraftforge.gradle.forge'
 
 group = 'com.straincraft'
 version = '1.0.0'
@@ -9,7 +19,7 @@ archivesBaseName = 'straincraft'
 minecraft {
     version = '1.12.2-14.23.5.2860'
     runDir = 'run'
-    mappings = 'stable_39'
+    mappings = 'snapshot_20171003'
     makeObfSourceJar = false
 }
 
