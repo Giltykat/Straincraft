@@ -3,13 +3,6 @@ pluginManagement {
         gradlePluginPortal()
         maven { url = 'https://maven.minecraftforge.net/' }
     }
-    resolutionStrategy {
-        eachPlugin {
-            if (requested.id.id == 'net.minecraftforge.gradle.forge') {
-                useModule('net.minecraftforge.gradle:ForgeGradle:6.0.24')
-            }
-        }
-    }
 }
 
 rootProject.name = 'straincraft'
